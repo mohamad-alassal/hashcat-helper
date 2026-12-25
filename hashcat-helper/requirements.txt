@@ -1,0 +1,3 @@
+# No third-party dependencies — everything here is Python standard library
+# (subprocess, glob, readline). Kept intentionally dependency-free so it
+# just works on a stock Kali install.
